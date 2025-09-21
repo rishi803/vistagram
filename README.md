@@ -2,7 +2,7 @@
 
 A modern, Instagram-inspired social media platform built with Next.js 15, featuring real-time image sharing, camera capture, and social engagement features.
 
-![Vistagram Preview](https://vistagram-neon.vercel.app/)
+Live Deployed URL: https://vistagram-neon.vercel.app/
 
 ## ✨ Features
 
